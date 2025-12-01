@@ -1,0 +1,109 @@
+/* Overwrite Bootstrap */
+.row {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.col-md-4 {
+  padding-left: 0;
+}
+
+.col-md-8 {
+  padding-left: 10px;
+  padding-right: 0;
+}
+
+.col-12 {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* Overwrite Navigation */
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+/* Overwrite Accordion */
+.accordion-button {
+  background-color: #444003; /* Rotten green */
+  color: #ffffff; /* White */
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #6f8e74; /* Dark green */
+  color: #ffffff; /* White */
+}
+
+.accordion-button:focus {
+  box-shadow: none; /* Remove blue border on focus */
+}
+
+/* Carousel */
+#top-wrapper {
+  position: relative;
+}
+
+#cta {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  background-color: rgba(0, 0, 0, 0.25);
+}
+
+/* Farm Explanation */
+#indonesia {
+  height: 200px;
+  background-image: url("/images/indonesia.png");
+  background-size: cover;
+  background-position: center;
+}
+#spain {
+  height: 200px;
+  background-image: url("/images/spain.png");
+  background-size: cover;
+  background-position: center;
+}
+#vietnam {
+  height: 200px;
+  background-image: url("/images/vietnam.png");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Fix anchor due to sticky navbar */
+.my-section-anchor {
+  scroll-margin-top: 106px;
+}
+
+/* Fonts */
+.m-plus-rounded-1c-regular {
+  font-family: "M PLUS Rounded 1c", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.mochiy-pop-one-regular {
+  font-family: "Mochiy Pop One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Color Palette */
+.my-bg-darkgreen {
+  background-color: #6f8e74;
+}
+
+.my-bg-superlightgreen {
+  background-color: #c4d5c5;
+}
+
+.my-bg-lightgreen {
+  background-color: #a4b509;
+}
+
+.my-bg-rottengreen {
+  background-color: #444003;
+}
+
+.my-bg-superdarkgreen {
+  background-color: #162607;
+}
